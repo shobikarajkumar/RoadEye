@@ -1,0 +1,27 @@
+{
+  "name": "roadeye-platform",
+  "version": "1.0.0",
+  "description": "RoadEye — Intelligent Pothole Detection and Road Condition Mapping (Full-Stack Platform)",
+  "private": true,
+  "scripts": {
+    "install:frontend": "npm --prefix frontend install",
+    "dev:frontend": "npm --prefix frontend run dev",
+    "build:frontend": "npm --prefix frontend run build",
+    "preview:frontend": "npm --prefix frontend run preview",
+    "dev:backend": "python backend/run.py",
+    "test:backend": "pytest backend/tests -v"
+  },
+  "keywords": [
+    "roadeye",
+    "pothole-detection",
+    "road-condition-mapping",
+    "esp32",
+    "mpu6050",
+    "neo-6m",
+    "react",
+    "flask",
+    "leaflet",
+    "smart-city"
+  ],
+  "license": "MIT"
+}

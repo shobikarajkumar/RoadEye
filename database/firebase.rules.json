@@ -1,0 +1,22 @@
+{
+  "rules": {
+    "road_events": {
+      ".read": "auth != null",
+      ".write": "auth != null",
+      ".indexOn": ["status", "severity", "data_origin", "detected_at"]
+    },
+    "devices": {
+      ".read": "auth != null",
+      ".write": "auth != null"
+    },
+    "telemetry_logs": {
+      ".read": "auth != null",
+      ".write": "auth != null",
+      ".indexOn": ["device_uid", "recorded_at"]
+    },
+    "validation_records": {
+      ".read": "auth != null",
+      ".write": "auth != null"
+    }
+  }
+}
